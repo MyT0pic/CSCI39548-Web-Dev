@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <title> Jupiter </title>
         <style>
+            /* Style for title*/
             #header
             {
                 background-color: beige;
@@ -12,8 +13,9 @@
                 text-align: center;
                 border: solid 4px orange;
                 font-size: 32px;
-                background-image: url("jupiter.png");
+                background-image: url("Images/jupiter.png");
             }
+            /* Style for navigation*/
             #body1
             {
                 background-color: beige;
@@ -26,6 +28,7 @@
                 display: flex;
                 gap: 25px;
             }
+            /* Style for general body*/
             #body2
             {
                 background-color: beige;
@@ -37,19 +40,6 @@
                 font-size: 20px;
                 display: grid;
                 gap: 25px;
-            }
-            .image-container 
-            {
-                width: 350px;
-                height: 300px;
-                border: 1px solid black;
-                margin-bottom: 25px;
-            }
-            .image-container img 
-            {
-                width: 100%;
-                height: 100%;
-                object-fit: fill;
             }
         </style>
     </head>
@@ -84,33 +74,23 @@
         <div id = "body2">
             <p> Here's a close-up image of Jupiter's red spot: </p>
 
-            <img src = "Jupiter_Red_Spot.png">
+            <img src = "Images/Jupiter_Red_Spot.png">
         </div>
 
         <div id = "body2">
-            
-            <div id = "calculator">
-                <p> Your Weight on Jupiter: </p>
+            <p> A radio emission audio sample of Juno's flyby of one of Jupiter's moon named Ganymede: </p>
 
-                <input type = "number" id = "earthWeight" placeholder = "Enter your weight">
-
-                <button onclick = "calculatorWeight()"> calculate </button>
-
-                <p id = "result"> <!--result here--> </p>
-
-            </div>
+            <!--Click to play audio-->
+            <button onclick = "playjupiterAudio()"> Play audio sample. </button>
   
-            <script>
-                function calculatorWeight()
-                {
-                    let earthWeight = document.getElementById("earthWeight").value;
-                    let jupiterWeight = earthWeight * 2.527;
-
-                    document.getElementById("result").innerHTML = "Your weight on Jupiter would be about " + jupiterWeight.toFixed(1) + " pounds.";
-
-                    <!-- toFixed(n) cuts the decimal value to only n decimal point -->
-                }
-            </script>
+        <script>
+            //Plays an audio file
+            function playjupiterAudio()
+            {
+                let jup_aud = new Audio("Audios/Jupiter_Audio.wav");
+                jup_aud.play();
+            }
+        </script>
         </div>
     </body>
 </html>

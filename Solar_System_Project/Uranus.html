@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <title> Uranus </title>
         <style>
+            /* Style for title*/
             #header
             {
                 background-color: rgb(200, 220, 226);
@@ -12,8 +13,9 @@
                 text-align: center;
                 border: solid 4px white;
                 font-size: 32px;
-                background-image: url("uranus.png");
+                background-image: url("Images/uranus.png");
             }
+            /* Style for navigation*/
             #body1
             {
                 background-color: rgb(200, 220, 226);
@@ -26,6 +28,7 @@
                 display: flex;
                 gap: 25px;
             }
+            /* Style for general body*/
             #body2
             {
                 background-color: rgb(200, 220, 226);
@@ -37,19 +40,6 @@
                 font-size: 20px;
                 display: grid;
                 gap: 25px;
-            }
-            .image-container 
-            {
-                width: 350px;
-                height: 300px;
-                border: 1px solid black;
-                margin-bottom: 25px;
-            }
-            .image-container img 
-            {
-                width: 100%;
-                height: 100%;
-                object-fit: fill;
             }
         </style>
     </head>
@@ -84,31 +74,25 @@
         <div id = "body2">
             <p> Here's Uranus' rings: </p>
 
-            <img src = "Uranus_Ring.png">
-        </div>
+            <img src = "Images/Uranus_Ring.png" id = "image1">
 
-        <div id = "body2">
-            
-            <div id = "calculator">
-                <p> Your Weight on Uranus: </p>
+            <button onclick = "rotateImage()"> Click to rotate image </button>
 
-                <input type = "number" id = "earthWeight" placeholder = "Enter your weight">
-
-                <button onclick = "calculatorWeight()"> calculate </button>
-
-                <p id = "result"> <!--new weight here--> </p>
-
-            </div>
-  
             <script>
-                function calculatorWeight()
+                //Default rotation
+                let rotation = 0;
+
+                function rotateImage()
                 {
-                    let earthWeight = document.getElementById("earthWeight").value;
-                    let uranusWeight = earthWeight * 0.918;
+                    //Every click rotate the img by 90 degrees
+                    rotation += 90;
 
-                    document.getElementById("result").innerHTML = "Your weight on Uranus would be about " + uranusWeight.toFixed(1) + " pounds.";
+                    //Img to be rotated
+                    let image = document.getElementById("image1");
 
-                    <!-- toFixed(n) cuts the decimal value to only n decimal point -->
+
+                    //Rotation of the image
+                    image.style.transform = "rotate(" + rotation + "deg)";
                 }
             </script>
         </div>

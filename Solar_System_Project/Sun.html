@@ -4,21 +4,23 @@
         <meta charset="utf-8">
         <title> Sun </title>
         <style>
+            /* Style for title*/
             #header
             {
                 background-color: lightgoldenrodyellow;
-                color: gold;
+                color: darkred;
                 padding: 16px;
                 text-align: center;
                 border: solid 4px yellow;
                 font-size: 32px;
-                background-image: url("sun.png");
+                background-image: url("Images/sun.png");
                 
             }
+            /* Style for navigation*/
             #body1
             {
                 background-color: lightgoldenrodyellow;
-                color: gold;
+                color: darkred;
                 padding: 16px;
                 text-align: center;
                 justify-content: center;
@@ -27,10 +29,11 @@
                 display: flex;
                 gap: 25px;
             }
+            /* Style for general body*/
             #body2
             {
                 background-color: lightgoldenrodyellow;
-                color: gold;
+                color: darkred;
                 padding: 16px;
                 text-align: center;
                 justify-content: center;
@@ -38,19 +41,6 @@
                 font-size: 20px;
                 display: grid;
                 gap: 25px;
-            }
-            .image-container 
-            {
-                width: 350px;
-                height: 300px;
-                border: 1px solid black;
-                margin-bottom: 25px;
-            }
-            .image-container img 
-            {
-                width: 100%;
-                height: 100%;
-                object-fit: fill;
             }
         </style>
     </head>
@@ -85,31 +75,25 @@
         <div id = "body2">
             <p> Here's a close-up image of Sun's solar flare: </p>
 
-            <img src = "Sun_Solar_Flare.png">
-        </div>
+            <img src = "Images/Sun_Solar_Flare.png">
 
-        <div id = "body2">
-            
-            <div id = "calculator">
-                <p> Your Weight on the sun: </p>
+            <p> Click for more image! </p>
 
-                <input type = "number" id = "earthWeight" placeholder = "Enter your weight">
+            <!-- Display hidden image here -->
+            <img src = "" id = "hiddenimage">
 
-                <button onclick = "calculatorWeight()"> calculate </button>
+            <button type = "button" id = "buttonshowimage" onclick = displayImage()> Show image </button>
 
-                <p id = "result"> <!-- result here --> </p>
-
-            </div>
-  
             <script>
-                function calculatorWeight()
+                function displayImage()
                 {
-                    let earthWeight = document.getElementById("earthWeight").value;
-                    let sunWeight = earthWeight * 27.93;
+                    let image = document.getElementById("hiddenimage");
 
-                    document.getElementById("result").innerHTML = "Your weight on the sun would be about " + sunWeight.toFixed(1) + " pounds.";
-
-                    <!-- toFixed(n) cuts the decimal value to only n decimal point -->
+                    //Showing the hidden image
+                    image.src = "Images/sun2.png";    
+                    
+                    //Remove show image button
+                    document.getElementById("buttonshowimage").style.display = "none";
                 }
             </script>
         </div>

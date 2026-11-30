@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <title> Venus </title>
         <style>
+            /* Style for title*/
             #header
             {
                 background-color: palegoldenrod;
@@ -12,9 +13,10 @@
                 text-align: center;
                 border: solid 4px yellow;
                 font-size: 32px;
-                background-image: url("venus.png");
+                background-image: url("Images/venus.png");
                 
             }
+            /* Style for navigation*/
             #body1
             {
                 background-color: palegoldenrod;
@@ -27,6 +29,7 @@
                 display: flex;
                 gap: 25px;
             }
+            /* Style for general body*/
             #body2
             {
                 background-color: palegoldenrod;
@@ -38,19 +41,6 @@
                 font-size: 20px;
                 display: grid;
                 gap: 25px;
-            }
-            .image-container 
-            {
-                width: 350px;
-                height: 300px;
-                border: 1px solid black;
-                margin-bottom: 25px;
-            }
-            .image-container img 
-            {
-                width: 100%;
-                height: 100%;
-                object-fit: fill;
             }
         </style>
     </head>
@@ -80,38 +70,28 @@
             <f3> Fact 3: Venus reflects around 70% of all the sunlight it receives. </f3>
             <f4> Fact 4: Venus completes its rotation, about every 243 Earth days, longer than its revolution around the sun which is around 225 Earth days. </f4>
             <f5> Fact 5: Venus has the least eccentric orbit, orbiting nearly in a perfect circle. </f5>
+
+            <!-- Display hidden fun facts here -->
+            <p id = "hiddentext"> </p>
+
+            <button type = "button" id = "buttonshowtext" onclick = displayText()> Show more fun fact </button>
+
+            <script>
+                function displayText()
+                {
+                    //Adding more fun fact
+                    document.getElementById("hiddentext").innerHTML = "Fact 6: The atmosphere pressure on the surface is about 92 times of that of Earth's.";
+
+                    //Remove show image button
+                    document.getElementById("buttonshowtext").style.display = "none";
+                }
+            </script>
         </div>
 
         <div id = "body2">
             <p> NASA's computer generated image of Venus' surface terrian: </p>
 
-            <img src = "Venus_Terrian.png">
-        </div>
-
-        <div id = "body2">
-            
-            <div id = "calculator">
-                <p> Your Weight on Venus: </p>
-
-                <input type = "number" id = "earthWeight" placeholder = "Enter your weight">
-
-                <button onclick = "calculatorWeight()"> calculate </button>
-
-                <p id = "result"> <!-- result here --> </p>
-
-            </div>
-  
-            <script>
-                function calculatorWeight()
-                {
-                    let earthWeight = document.getElementById("earthWeight").value;
-                    let venusWeight = earthWeight * 0.904;
-
-                    document.getElementById("result").innerHTML = "Your weight on Venus would be about " + venusWeight.toFixed(1) + " pounds.";
-
-                    <!-- toFixed(n) cuts the decimal value to only n decimal point -->
-                }
-            </script>
+            <img src = "Images/Venus_Terrian.png" height="500">
         </div>
     </body>
 </html>

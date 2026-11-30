@@ -5,6 +5,7 @@
     <title> Solar System </title>    
     <!--stylistic choice goes here-->
         <style>
+            /* Style for title*/
             #header
             {
                 background-color: black;
@@ -14,6 +15,7 @@
                 border: solid 4px grey;
                 font-size: 32px;
             }
+            /* Style for navigation*/
             #body1
             {
                 background-color: black;
@@ -26,6 +28,7 @@
                 display: flex;
                 gap: 25px;
             }
+            /* Style for general body*/
             #body2
             {
                 background-color: black;
@@ -220,6 +223,15 @@
             <a href="Uranus.html"> Visit Uranus </a>
             <a href="Neptune.html"> Visit Neptune </a>
         </div>
+
+        <div id = "body2">
+            <p> Intro to the Solar System: </p>
+            <p>
+                    Welcome to the solar system. It's the planetary system that contains the sun, four terrestrial planets
+                and four gas giants. Most importantly, the solar system includes the planet we are familiar with as it's our known home planet where we reside and thrive on which is Earth.
+                However, there are also more things to explore like other planets, the sun, Earth's moon and other celestial objects.
+            </p>
+        </div>
   
         <div id = "body2">
             <p> Fun Facts: </p>
@@ -228,50 +240,44 @@
             <p> Fact 3: There's the Kuiper Belt, filled with various dwarf planets and asteroids, outer around Neptune's orbit. </p>
             <P> Fact 4: The closest star to our sun is Proxima Centauri from the Alpha Centauri system. </P>
             <p> Fact 5: The planets of the solar system is separated between the terrestrial planets and the gas giants category. </p>
-                
-
-            
         </div>
 
         <div id = "bodyanimation">
             <div class="solar-system">
 
-                <img class = "sun" src = "sun.png">
+                <img class = "sun" src = "Images/sun.png">
 
                 <div class="orbit mercury-orbit">
-                    <img class="planet" src="mercury.png" height="25px">
+                    <img class="planet" src="Images/mercury.png" height="25px">
                 </div>
 
                 <div class="orbit venus-orbit">
-                    <img class="planet" src="venus.png" height="25px">
+                    <img class="planet" src="Images/venus.png" height="25px">
                 </div>
 
                 <div class="orbit earth-orbit">
-                    <img class="planet" src="Earth1.png" height="25px">
+                    <img class="planet" src="Images/Earth1.png" height="25px">
                 </div>
 
                 <div class="orbit mars-orbit">
-                    <img class="planet" src="mars.png" height="25px">
+                    <img class="planet" src="Images/mars.png" height="25px">
                 </div>
 
                 <div class="orbit jupiter-orbit">
-                    <img class="planet" src="jupiter.png" height="55px">
+                    <img class="planet" src="Images/jupiter.png" height="55px">
                 </div>
 
                 <div class="orbit saturn-orbit">
-                    <img class="planet" src="saturn.png" height="55px">
+                    <img class="planet" src="Images/saturn.png" height="55px">
                 </div>
 
                 <div class="orbit uranus-orbit">
-                    <img class="planet" src = "uranus.png" height="55px">
+                    <img class="planet" src = "Images/uranus.png" height="55px">
                 </div>
 
                 <div class="orbit neptune-orbit">
-                    <img class="planet" src = "neptune.png" height="55px">
+                    <img class="planet" src = "Images/neptune.png" height="55px">
                 </div>
-
-                
-
             </div>
 
             <button onclick="toggleAnimate()">Stop Animation</button>

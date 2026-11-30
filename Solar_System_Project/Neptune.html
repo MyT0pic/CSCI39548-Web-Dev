@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <title> Neptune </title>
         <style>
+            /* Style for title*/
             #header
             {
                 background-color: rgb(100, 100, 255);
@@ -12,8 +13,9 @@
                 text-align: center;
                 border: solid 4px blue;
                 font-size: 32px;
-                background-image: url("neptune.png");
+                background-image: url("Images/neptune.png");
             }
+            /* Style for navigation*/
             #body1
             {
                 background-color: rgb(100, 100, 255);
@@ -26,6 +28,7 @@
                 display: flex;
                 gap: 25px;
             }
+            /* Style for general body*/
             #body2
             {
                 background-color: rgb(100, 100, 255);
@@ -37,19 +40,6 @@
                 font-size: 20px;
                 display: grid;
                 gap: 25px;
-            }
-            .image-container 
-            {
-                width: 350px;
-                height: 300px;
-                border: 1px solid black;
-                margin-bottom: 25px;
-            }
-            .image-container img 
-            {
-                width: 100%;
-                height: 100%;
-                object-fit: fill;
             }
         </style>
     </head>
@@ -73,44 +63,36 @@
         </div>
 
         <div id = "body2">
-            <f0> Fun Facts: </f0>
-            <f1> Fact 1: Neptune's rotation is around 16 hours, while its revolution around the sun is around 165 Earth years. </f1>
-            <f2> Fact 2: Neptune has a total of 6 known rings with some containing ring arcs or clusters of dust particles in a ring. </f2>
-            <f3> Fact 3: Neptune is the only planet that's is invisible to the human eyes unless observed through a telescope. </f3>
-            <f4> Fact 4: Neptune has the greatest density out of all the gas giants, at about 1.64 g/cm³. </f4>
-            <f5> Fact 5: Neptune has the fastest wind speeds of any planet at around a wind speed of 2,160 km/h. </f5>
+            <p> Click Here for a Random Fun Fact Out of 5: </p>
+
+            <p id = "fact"> <!--innerHTML goes here--> </p>
+
+            <button onclick = "showFact()"> Click here for random facts! </button>
+
+            <!-- Scripts are at the end of body -->
+            <script>
+                // List of facts
+                let facts = [
+                "Fact 1: Neptune's rotation is around 16 hours, while its revolution around the sun is around 165 Earth years.",
+                "Fact 2: Neptune has a total of 6 known rings with some containing ring arcs or clusters of dust particles in a ring.",
+                "Fact 3: Neptune is the only planet that's is invisible to the human eyes unless observed through a telescope.",
+                "Fact 4: Neptune has the greatest density out of all the gas giants, at about 1.64 g/cm³",
+                "Fact 5: Neptune has the fastest wind speeds of any planet at around a wind speed of 2,160 km/h",
+                ];
+
+            function showFact()
+            {
+                // Randomly selecting facts evenly based on the number of elements
+                let random_num = Math.floor(Math.random() * facts.length);
+                document.getElementById("fact").innerHTML = facts[random_num];
+            }
+            </script>
         </div>
 
         <div id = "body2">
             <p> Here's a close-up of Neptune's dark spot: </p>
 
-            <img src = "Neptune_Dark_Spot.png">
-        </div>
-
-        <div id = "body2">
-            
-            <div id = "calculator">
-                <p> Your Weight on Neptune: </p>
-
-                <input type = "number" id = "earthWeight" placeholder = "Enter your weight">
-
-                <button onclick = "calculatorWeight()"> calculate </button>
-
-                <p id = "result"> <!--neptuneweight here--> </p>
-
-            </div>
-  
-            <script>
-                function calculatorWeight()
-                {
-                    let earthWeight = document.getElementById("earthWeight").value;
-                    let neptuneWeight = earthWeight * 1.149;
-
-                    document.getElementById("result").innerHTML = "Your weight on Neptune would be about " + neptuneWeight.toFixed(1) + " pounds.";
-
-                    <!-- toFixed(n) cuts the decimal value to only n decimal point -->
-                }
-            </script>
+            <img src = "Images/Neptune_Dark_Spot.png" height = "300" width = "400">
         </div>
     </body>
 </html>

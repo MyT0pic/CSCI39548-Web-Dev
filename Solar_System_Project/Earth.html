@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <title> Earth </title>
         <style>
+            /* Style for title*/
             #header
             {
                 background-color: lightblue;
@@ -12,8 +13,9 @@
                 text-align: center;
                 border: solid 4px blue;
                 font-size: 32px;
-                background-image: url("Earth1.png");
+                background-image: url("Images/Earth1.png");
             }
+            /* Style for navigation*/
             #body1
             {
                 background-color: lightblue;
@@ -26,6 +28,7 @@
                 display: flex;
                 gap: 25px;
             }
+            /* Style for general body*/
             #body2
             {
                 background-color: lightblue;
@@ -37,19 +40,6 @@
                 font-size: 20px;
                 display: grid;
                 gap: 25px;
-            }
-            .image-container 
-            {
-                width: 350px;
-                height: 300px;
-                border: 1px solid black;
-                margin-bottom: 25px;
-            }
-            .image-container img 
-            {
-                width: 100%;
-                height: 100%;
-                object-fit: fill;
             }
         </style>
     </head>
@@ -83,9 +73,8 @@
 
         <div id = "body2">
             <p> Here's an image of a city road on Earth's surface: </p>
-            <div class = "image-container">
-                <img src = "City_Road.png">
-            </div>
+           
+            <img src = "Images/City_Road.png">
 
             <button onclick = "playMusic()"> Click to play an audio from Earth! </button>
         </div>
@@ -93,19 +82,9 @@
         <script>
             function playMusic()
             {
-                let roadnoise = new Audio("Earth_City_Noise.mp3");
+                let roadnoise = new Audio("Audios/Earth_City_Noise.mp3");
                 roadnoise.play();
             }
         </script>
-
-        
-
     </body>
 </html>
-
-<!-- Every page needs: -->
-<!-- Navigation to all 10 pages -->
-<!-- 2 images with alt text -->
-<!-- 1 unique JS interaction -->
-<!-- Unique matching themes -->
-<!-- Header title + at least 5 fun facts -->

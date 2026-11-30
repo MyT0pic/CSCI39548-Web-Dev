@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <title> Saturn </title>
         <style>
+            /* Style for title*/
             #header
             {
                 background-color: beige;
@@ -12,8 +13,9 @@
                 text-align: center;
                 border: solid 4px rgb(255, 255, 201);
                 font-size: 32px;
-                background-image: url("saturn.png");
+                background-image: url("Images/saturn.png");
             }
+            /* Style for naviagtion*/
             #body1
             {
                 background-color: beige;
@@ -26,6 +28,7 @@
                 display: flex;
                 gap: 25px;
             }
+            /* Style for general body*/
             #body2
             {
                 background-color: beige;
@@ -37,19 +40,6 @@
                 font-size: 20px;
                 display: grid;
                 gap: 25px;
-            }
-            .image-container 
-            {
-                width: 350px;
-                height: 300px;
-                border: 1px solid black;
-                margin-bottom: 25px;
-            }
-            .image-container img 
-            {
-                width: 100%;
-                height: 100%;
-                object-fit: fill;
             }
         </style>
     </head>
@@ -84,7 +74,7 @@
         <div id = "body2">
             <p> Here's a close-up image of Saturn's various layers of rings: </p>
 
-            <img src = "Saturn_Ring.png">
+            <img src = "Images/Saturn_Ring.png">
         </div>
 
         <div id = "body2">
@@ -94,6 +84,7 @@
 
                 <input type = "number" id = "earthWeight" placeholder = "Enter your weight">
 
+                <!-- Click to convert one's weight from Earth to Saturn -->
                 <button onclick = "calculatorWeight()"> calculate </button>
 
                 <p id = "result"> <!--new weight here--> </p>
@@ -103,9 +94,11 @@
             <script>
                 function calculatorWeight()
                 {
+                    // Calculate the weight on Saturn
                     let earthWeight = document.getElementById("earthWeight").value;
                     let saturnWeight = earthWeight * 1.064;
 
+                    // Return weight on Saturn
                     document.getElementById("result").innerHTML = "Your weight on Saturn would be about " + saturnWeight.toFixed(1) + " pounds.";
 
                     <!-- toFixed(n) cuts the decimal value to only n decimal point -->
