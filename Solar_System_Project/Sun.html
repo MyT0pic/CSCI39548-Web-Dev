@@ -77,7 +77,7 @@
 
             <img src = "Images/Sun_Solar_Flare.png">
 
-            <p> Click for more image! </p>
+            <p id = "hiddenimagetitle"> Click for more image! </p>
 
             <!-- Display hidden image here -->
             <img src = "" id = "hiddenimage">
@@ -90,10 +90,15 @@
                     let image = document.getElementById("hiddenimage");
 
                     //Showing the hidden image
-                    image.src = "Images/sun2.png";    
+                    image.src = "Images/sun2.png";   
+                    image.height = "500";
+                    image.width = "700"; 
                     
                     //Remove show image button
                     document.getElementById("buttonshowimage").style.display = "none";
+
+                    //New image title
+                    document.getElementById("hiddenimagetitle").innerHTML = "View of the entire sun:"
                 }
             </script>
         </div>
